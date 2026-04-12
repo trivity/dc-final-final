@@ -33,6 +33,7 @@ const REGIONS = [
     heading: "AC Installation & Repair in Manjimup & Surrounds",
     body: "Servicing the southern reaches of the South West, from Manjimup to Pemberton and beyond. Whether you're a timber town local or running a tourism business in the tall timber country, we deliver the same reliable, professional service that has earned us 50+ five-star reviews across the region.",
     image: "/images/airco-unit-outside.jpg",
+    imagePosition: "object-bottom",
   },
 ];
 
@@ -98,7 +99,7 @@ export default function ServiceAreasSection() {
                     <img
                       src={region.image}
                       alt={`${region.label} area`}
-                      className="w-full h-full object-cover"
+                      className={`w-full h-full object-cover ${region.imagePosition || ""}`}
                     />
                   </div>
                 </div>
