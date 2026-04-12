@@ -56,7 +56,7 @@ const SERVICES_DATA = [
       "Performance optimisation",
     ],
     image:
-      "https://images.unsplash.com/photo-1762529716272-b316f61502e7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBicmlnaHQlMjBjb21mb3J0YWJsZSUyMGxpdmluZyUyMHJvb20lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NzU5NTgxMjN8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1767091116911-afd6612c53c6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBicmlnaHQlMjBob21lJTIwaW50ZXJpb3IlMjBsaXZpbmclMjByb29tJTIwY29tZm9ydGFibGV8ZW58MHx8fHwxNzc1OTU4OTcyfDA&ixlib=rb-4.1.0&q=85",
   },
   {
     id: "ducted",
@@ -73,7 +73,7 @@ const SERVICES_DATA = [
       "Ongoing maintenance plans available",
     ],
     image:
-      "https://images.unsplash.com/photo-1758448511421-debb41f3e621?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBicmlnaHQlMjBjb21mb3J0YWJsZSUyMGxpdmluZyUyMHJvb20lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NzU5NTgxMjN8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1749703977772-4008c36ba7c9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBicmlnaHQlMjBob21lJTIwaW50ZXJpb3IlMjBsaXZpbmclMjByb29tJTIwY29tZm9ydGFibGV8ZW58MHx8fHwxNzc1OTU4OTcyfDA&ixlib=rb-4.1.0&q=85",
   },
 ];
 
