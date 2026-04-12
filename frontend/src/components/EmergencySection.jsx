@@ -25,7 +25,7 @@ export default function EmergencySection() {
             </div>
             <h2
               className={`font-heading font-black text-3xl md:text-5xl tracking-tight mb-4 leading-tight ${
-                isVisible ? "animate-fade-up" : "opacity-0"
+                "animate-fade-up"
               }`}
             >
               When your AC breaks down
@@ -34,7 +34,7 @@ export default function EmergencySection() {
             </h2>
             <p
               className={`text-[#FAFAFA]/70 text-base md:text-lg leading-relaxed max-w-xl ${
-                isVisible ? "animate-fade-up stagger-1" : "opacity-0"
+                "animate-fade-up stagger-1"
               }`}
             >
               South West summers are unforgiving. Don't suffer through the heat.

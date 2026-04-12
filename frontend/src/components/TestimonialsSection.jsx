@@ -81,7 +81,7 @@ export default function TestimonialsSection() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <h2
             className={`font-heading font-bold text-3xl md:text-4xl tracking-tight text-[#010101] ${
-              isVisible ? "animate-fade-up" : "opacity-0"
+              "animate-fade-up"
             }`}
           >
             50+ Five-Star Reviews

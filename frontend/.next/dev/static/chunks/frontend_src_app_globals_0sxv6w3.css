@@ -966,7 +966,7 @@ body {
 }
 
 .animate-fade-up {
-  animation: .6s ease-out forwards fade-up;
+  animation: .6s ease-out both fade-up;
 }
 
 @keyframes marquee {

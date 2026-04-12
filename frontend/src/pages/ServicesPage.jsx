@@ -83,7 +83,7 @@ function ServiceBlock({ service, index }) {
       id={service.id}
       data-testid={`service-detail-${service.id}`}
       className={`grid grid-cols-1 md:grid-cols-12 gap-8 items-center ${
-        isVisible ? "animate-fade-up" : "opacity-0"
+        "animate-fade-up"
       }`}
     >
       <div className={`md:col-span-7 ${isEven ? "" : "md:order-2"}`}>

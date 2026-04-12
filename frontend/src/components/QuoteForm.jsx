@@ -80,7 +80,7 @@ export default function QuoteForm({ variant = "default" }) {
         <h2
           className={`font-heading font-bold text-3xl md:text-4xl tracking-tight mb-8 ${
             isDark ? "text-[#FAFAFA]" : "text-[#010101]"
-          } ${isVisible ? "animate-fade-up" : "opacity-0"}`}
+          } ${"animate-fade-up"}`}
         >
           Get Your Free Quote
         </h2>

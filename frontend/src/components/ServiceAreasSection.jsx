@@ -55,7 +55,7 @@ export default function ServiceAreasSection() {
         </p>
         <h2
           className={`font-heading font-bold text-3xl md:text-4xl tracking-tight text-[#010101] mb-10 ${
-            isVisible ? "animate-fade-up" : "opacity-0"
+            "animate-fade-up"
           }`}
         >
           Service Areas

@@ -94,7 +94,7 @@ export default function ContactPage() {
             {/* Contact Details */}
             <div
               className={`md:col-span-5 ${
-                isVisible ? "animate-fade-up" : "opacity-0"
+                "animate-fade-up"
               }`}
             >
               <h2 className="font-heading font-bold text-2xl text-[#010101] mb-6">
@@ -139,7 +139,7 @@ export default function ContactPage() {
             {/* Contact Form */}
             <div
               className={`md:col-span-7 ${
-                isVisible ? "animate-fade-up stagger-2" : "opacity-0"
+                "animate-fade-up stagger-2"
               }`}
             >
               <div className="bg-[#F5F5F5] p-6 md:p-10">

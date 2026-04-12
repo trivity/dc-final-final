@@ -412,7 +412,7 @@ function QuoteForm({ variant = "default" }) {
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                    className: `font-heading font-bold text-3xl md:text-4xl tracking-tight mb-8 ${isDark ? "text-[#FAFAFA]" : "text-[#010101]"} ${isVisible ? "animate-fade-up" : "opacity-0"}`,
+                    className: `font-heading font-bold text-3xl md:text-4xl tracking-tight mb-8 ${isDark ? "text-[#FAFAFA]" : "text-[#010101]"} ${"animate-fade-up"}`,
                     children: "Get Your Free Quote"
                 }, void 0, false, {
                     fileName: "[project]/frontend/src/components/QuoteForm.jsx",
@@ -662,7 +662,7 @@ function ServiceBlock({ service, index }) {
         ref: ref,
         id: service.id,
         "data-testid": `service-detail-${service.id}`,
-        className: `grid grid-cols-1 md:grid-cols-12 gap-8 items-center ${isVisible ? "animate-fade-up" : "opacity-0"}`,
+        className: `grid grid-cols-1 md:grid-cols-12 gap-8 items-center ${"animate-fade-up"}`,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: `md:col-span-7 ${isEven ? "" : "md:order-2"}`,

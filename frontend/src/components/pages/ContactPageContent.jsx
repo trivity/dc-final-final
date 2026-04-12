@@ -59,7 +59,7 @@ export default function ContactPageContent() {
       <section ref={ref} className="py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-12">
-            <div className={`md:col-span-5 ${isVisible ? "animate-fade-up" : "opacity-0"}`}>
+            <div className={`md:col-span-5 ${"animate-fade-up"}`}>
               <h2 className="font-heading font-bold text-2xl text-[#010101] mb-6">Get in touch</h2>
               <p className="text-[#010101]/70 text-base leading-relaxed mb-8">
                 Ready for a free quote? Have a question about your AC system? Get in touch and we&apos;ll get back to you as soon as possible.
@@ -82,7 +82,7 @@ export default function ContactPageContent() {
                 ))}
               </div>
             </div>
-            <div className={`md:col-span-7 ${isVisible ? "animate-fade-up stagger-2" : "opacity-0"}`}>
+            <div className={`md:col-span-7 ${"animate-fade-up stagger-2"}`}>
               <div className="bg-[#F5F5F5] p-6 md:p-10">
                 <h3 className="font-heading font-bold text-xl text-[#010101] mb-6">Send us a message</h3>
                 <form onSubmit={handleSubmit} className="flex flex-col gap-4">
