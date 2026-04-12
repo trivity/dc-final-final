@@ -66,8 +66,8 @@ export default function AboutPage() {
             <div className="md:col-span-5">
               <div className="aspect-[3/4] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1757032542921-a465d94a622c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwxfHxhdXN0cmFsaWFuJTIwbG9jYWwlMjBzcG9ydHMlMjBmaWVsZCUyMGNvbW11bml0eXxlbnwwfHx8fDE3NzU5NTgxMjN8MA&ixlib=rb-4.1.0&q=85"
-                  alt="DG Air Southwest community"
+                  src="/images/meet-the-team.webp"
+                  alt="DG Air Southwest team"
                   className="w-full h-full object-cover"
                 />
               </div>

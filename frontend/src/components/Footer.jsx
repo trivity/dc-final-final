@@ -9,9 +9,11 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-8">
           {/* Brand */}
           <div className="md:col-span-5">
-            <h2 className="font-heading font-black text-3xl md:text-5xl tracking-tight mb-6">
-              DG Air<br />Southwest
-            </h2>
+            <img
+              src="/images/logo-text.png"
+              alt="DG Air Southwest"
+              className="h-14 md:h-20 w-auto mb-6"
+            />
             <p className="text-[#FAFAFA]/70 text-base leading-relaxed max-w-sm">
               Your local, family-run air conditioning experts serving the South West of Western Australia.
             </p>
@@ -80,7 +82,7 @@ export default function Footer() {
           </p>
           <div className="flex items-center gap-6">
             <a
-              href="https://www.instagram.com/dgairsouthwest"
+              href="https://www.instagram.com/dgairsouthwest/"
               target="_blank"
               rel="noopener noreferrer"
               data-testid="footer-instagram"
@@ -89,7 +91,7 @@ export default function Footer() {
               Instagram
             </a>
             <a
-              href="https://www.facebook.com/dgairsouthwest"
+              href="https://www.facebook.com/profile.php?id=100092355480230"
               target="_blank"
               rel="noopener noreferrer"
               data-testid="footer-facebook"
@@ -98,7 +100,7 @@ export default function Footer() {
               Facebook
             </a>
             <a
-              href="https://g.page/dgairsouthwest"
+              href="https://www.google.com/search?q=DG+Air+South+West+Bunbury+reviews"
               target="_blank"
               rel="noopener noreferrer"
               data-testid="footer-google-reviews"

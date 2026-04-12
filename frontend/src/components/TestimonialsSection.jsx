@@ -84,7 +84,7 @@ export default function TestimonialsSection() {
             50+ Five-Star Reviews
           </h2>
           <a
-            href="https://g.page/dgairsouthwest"
+            href="https://www.google.com/search?q=DG+Air+South+West+Bunbury+reviews"
             target="_blank"
             rel="noopener noreferrer"
             data-testid="testimonials-google-link"

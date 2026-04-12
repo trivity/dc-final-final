@@ -18,12 +18,12 @@ export default function HeroSection() {
       data-testid="hero-section"
       className="relative min-h-screen flex items-center bg-[#FAFAFA] pt-20 overflow-hidden"
     >
-      {/* Background texture */}
+      {/* Background - owner photo */}
       <div className="absolute top-0 right-0 w-1/2 h-full hidden lg:block">
         <img
-          src="https://images.unsplash.com/photo-1771015138462-373d8c1392e7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwxfHxibGFjayUyMGFuZCUyMHdoaXRlJTIwYWJzdHJhY3QlMjB3YXZlJTIwdGV4dHVyZXxlbnwwfHx8fDE3NzU5NTgxMzV8MA&ixlib=rb-4.1.0&q=85"
-          alt="Abstract texture"
-          className="w-full h-full object-cover opacity-20"
+          src="/images/owner-with-aircon.webp"
+          alt="Dylan from DG Air Southwest"
+          className="w-full h-full object-cover opacity-30"
         />
         <div className="absolute inset-0 bg-gradient-to-l from-transparent to-[#FAFAFA]" />
       </div>
@@ -110,8 +110,8 @@ export default function HeroSection() {
           <div className="lg:col-span-5 lg:hidden">
             <div className="relative aspect-[4/3] rounded-lg overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1762529716272-b316f61502e7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBicmlnaHQlMjBjb21mb3J0YWJsZSUyMGxpdmluZyUyMHJvb20lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NzU5NTgxMjN8MA&ixlib=rb-4.1.0&q=85"
-                alt="Modern comfortable home"
+                src="/images/owner-with-aircon.webp"
+                alt="Dylan from DG Air Southwest at work"
                 className="w-full h-full object-cover"
               />
             </div>

@@ -24,9 +24,13 @@ export default function Navbar() {
         <Link
           to="/"
           data-testid="nav-logo"
-          className="font-heading font-black text-xl md:text-2xl text-[#010101] tracking-tight"
+          className="flex items-center"
         >
-          DG Air Southwest
+          <img
+            src="/images/logo-nav.png"
+            alt="DG Air Southwest"
+            className="h-10 md:h-14 w-auto invert"
+          />
         </Link>
 
         <div className="hidden md:flex items-center gap-8">

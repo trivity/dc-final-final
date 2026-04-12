@@ -8,7 +8,7 @@ const REGIONS = [
     suburbs: "Bunbury, East Bunbury, South Bunbury, Carey Park, Withers, College Grove, Glen Iris, Usher, Picton, Eaton, Millbridge, Pelican Point, Australind, Leschenault, Dalyellup, Gelorup",
     heading: "Bunbury's Go-To Air Conditioning Experts",
     body: "As East Bunbury locals ourselves, we know the Bunbury region inside and out. From beachside homes in Dalyellup to commercial spaces in the CBD, we provide fast, reliable air conditioning services tailored to Bunbury's unique coastal climate. Our deep ties to the community mean you're not just getting a technician - you're getting a neighbour who takes pride in their work.",
-    image: "https://images.unsplash.com/photo-1621769166090-3a40fec15272?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxidW5idXJ5JTIwd2VzdGVybiUyMGF1c3RyYWxpYSUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NzU5NTgxMzV8MA&ixlib=rb-4.1.0&q=85",
+    image: "/images/business-owner.jpg",
   },
   {
     id: "margaret-river",
@@ -16,7 +16,7 @@ const REGIONS = [
     suburbs: "Margaret River, Cowaramup, Gracetown, Prevelly, Gnarabup, Rosa Brook, Karridale, Witchcliffe, Augusta, Kudardup",
     heading: "Air Conditioning for the Margaret River Region",
     body: "The Margaret River region's mix of wineries, tourism businesses, and growing residential areas demands reliable climate control year-round. We service everything from boutique cellar doors to family homes, understanding the region's seasonal temperature swings and the importance of keeping your space comfortable for guests and family alike.",
-    image: "https://images.unsplash.com/photo-1621769166090-3a40fec15272?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxidW5idXJ5JTIwd2VzdGVybiUyMGF1c3RyYWxpYSUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NzU5NTgxMzV8MA&ixlib=rb-4.1.0&q=85",
+    image: "/images/team-working.jpg",
   },
   {
     id: "collie",
@@ -24,7 +24,7 @@ const REGIONS = [
     suburbs: "Collie, Allanson, Dardanup, Boyanup, Roelands, Waterloo, Wellington Mill, Worsley, Burekup, Crooked Brook, Ferguson",
     heading: "Trusted AC Services in Collie & Surrounds",
     body: "From Collie's hot inland summers to the rolling hills of Dardanup and Ferguson, our team provides expert air conditioning services across the region. We understand the unique demands of both rural properties and town residences, delivering solutions that work efficiently in the South West's variable inland climate.",
-    image: "https://images.unsplash.com/photo-1757032542921-a465d94a622c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwxfHxhdXN0cmFsaWFuJTIwbG9jYWwlMjBzcG9ydHMlMjBmaWVsZCUyMGNvbW11bml0eXxlbnwwfHx8fDE3NzU5NTgxMjN8MA&ixlib=rb-4.1.0&q=85",
+    image: "/images/team-members.webp",
   },
   {
     id: "manjimup",
@@ -32,7 +32,7 @@ const REGIONS = [
     suburbs: "Manjimup, Pemberton, Nannup, Deanmill, Jardee, Quinninup, Palgarup, Peerabeelup, Nyamup, Beedelup, Windy Harbour",
     heading: "AC Installation & Repair in Manjimup & Surrounds",
     body: "Servicing the southern reaches of the South West, from Manjimup to Pemberton and beyond. Whether you're a timber town local or running a tourism business in the tall timber country, we deliver the same reliable, professional service that has earned us 50+ five-star reviews across the region.",
-    image: "https://images.unsplash.com/photo-1621769166090-3a40fec15272?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxidW5idXJ5JTIwd2VzdGVybiUyMGF1c3RyYWxpYSUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NzU5NTgxMzV8MA&ixlib=rb-4.1.0&q=85",
+    image: "/images/airco-unit-outside.jpg",
   },
 ];
 
