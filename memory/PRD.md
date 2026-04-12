@@ -24,20 +24,16 @@ Build a modern, high-converting website for DG Air Southwest, an HVAC company in
 
 ## What's Been Implemented (Dec 2025)
 - Full 4-page website (Home, Services, About, Contact)
-- Hero section with CTA, trust badges
-- Services bento grid (Installation, Repairs, Maintenance, Ducted)
+- Real DG Air Southwest logo (DG monogram) in navbar and footer
+- All stock images replaced with client's real team/work photos from Google Drive
+- Real social links: Instagram (@dgairsouthwest), Facebook (profile), Google Reviews search
+- Hero section with CTA, trust badges, and owner photo background
+- Services bento grid with real work photos
 - 24/7 Emergency callout section
-- Testimonials marquee (6 reviews)
+- Testimonials marquee with Google Reviews link
 - Service Areas with Shadcn Tabs (Bunbury, Margaret River, Collie, Manjimup)
-- Quote form (POST /api/quotes) with service dropdown
-- Contact form (POST /api/contact)
-- Sticky glass navbar with mobile Sheet menu
-- Dark footer with Instagram, Facebook, Google Reviews links
-- Cabinet Grotesk + Satoshi typography from Fontshare
-- Scroll reveal animations
-- All data-testid attributes for testing
-- Backend: 8/8 API tests passing
-- Frontend: All pages and forms working
+- Quote form (POST /api/quotes) and Contact form (POST /api/contact)
+- Cabinet Grotesk + Satoshi typography, monochrome #010101/#FAFAFA design
 
 ## Prioritized Backlog
 ### P0 (Critical)
