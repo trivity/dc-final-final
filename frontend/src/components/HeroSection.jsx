@@ -17,8 +17,8 @@ export default function HeroSection() {
 
   return (
     <section data-testid="hero-section" className="relative min-h-screen flex items-center bg-[#FAFAFA] pt-20 overflow-hidden">
-      <div className="absolute top-0 right-0 w-[45%] h-full hidden lg:flex items-center justify-center bg-[#F5F5F5]">
-        <video autoPlay loop muted playsInline data-testid="hero-video" poster="/images/owner-with-aircon.webp" className="w-full h-full object-contain">
+      <div className="absolute top-0 right-0 w-[45%] h-full hidden lg:flex items-center justify-center bg-[#FAFAFA]">
+        <video autoPlay loop muted playsInline data-testid="hero-video" className="w-full h-full object-contain">
           <source src="/images/hero-video.mp4" type="video/mp4" />
         </video>
       </div>

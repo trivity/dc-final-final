@@ -1,6 +1,23 @@
 import { NextResponse } from "next/server";
-import clientPromise from "@/lib/mongodb";
 import { v4 as uuidv4 } from "uuid";
+import fs from "fs/promises";
+import path from "path";
+
+const DATA_FILE = path.join(process.cwd(), "data", "contacts.json");
+
+async function readContacts() {
+  try {
+    const data = await fs.readFile(DATA_FILE, "utf-8");
+    return JSON.parse(data);
+  } catch {
+    return [];
+  }
+}
+
+async function writeContacts(contacts) {
+  await fs.mkdir(path.dirname(DATA_FILE), { recursive: true });
+  await fs.writeFile(DATA_FILE, JSON.stringify(contacts, null, 2));
+}
 
 export async function POST(request) {
   try {
@@ -8,8 +25,6 @@ export async function POST(request) {
     if (!body.name || !body.email || !body.phone || !body.message) {
       return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
     }
-    const client = await clientPromise;
-    const db = client.db(process.env.DB_NAME || "test_database");
     const contact = {
       id: uuidv4(),
       name: body.name,
@@ -18,21 +33,20 @@ export async function POST(request) {
       message: body.message,
       created_at: new Date().toISOString(),
     };
-    await db.collection("contact_requests").insertOne(contact);
-    const { _id, ...response } = contact;
-    return NextResponse.json(response, { status: 201 });
+    const contacts = await readContacts();
+    contacts.push(contact);
+    await writeContacts(contacts);
+    return NextResponse.json(contact, { status: 201 });
   } catch (error) {
-    return NextResponse.json({ error: "Failed to create contact" }, { status: 500 });
+    return NextResponse.json({ error: "Failed to save contact" }, { status: 500 });
   }
 }
 
 export async function GET() {
   try {
-    const client = await clientPromise;
-    const db = client.db(process.env.DB_NAME || "test_database");
-    const contacts = await db.collection("contact_requests").find({}, { projection: { _id: 0 } }).toArray();
+    const contacts = await readContacts();
     return NextResponse.json(contacts);
-  } catch (error) {
-    return NextResponse.json({ error: "Failed to fetch contacts" }, { status: 500 });
+  } catch {
+    return NextResponse.json([], { status: 200 });
   }
 }

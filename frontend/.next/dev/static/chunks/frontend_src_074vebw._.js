@@ -107,14 +107,13 @@ function HeroSection() {
         className: "relative min-h-screen flex items-center bg-[#FAFAFA] pt-20 overflow-hidden",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute top-0 right-0 w-[45%] h-full hidden lg:flex items-center justify-center bg-[#F5F5F5]",
+                className: "absolute top-0 right-0 w-[45%] h-full hidden lg:flex items-center justify-center bg-[#FAFAFA]",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("video", {
                     autoPlay: true,
                     loop: true,
                     muted: true,
                     playsInline: true,
                     "data-testid": "hero-video",
-                    poster: "/images/owner-with-aircon.webp",
                     className: "w-full h-full object-contain",
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("source", {
                         src: "/images/hero-video.mp4",
