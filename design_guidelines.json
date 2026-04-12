@@ -1,0 +1,98 @@
+{
+  "project_name": "DG Air Southwest",
+  "domain": "HVAC / Home Services",
+  "theme": "light",
+  "archetype": "Archetype 4 (Swiss & High-Contrast)",
+  "design_philosophy": "High-contrast, Swiss-inspired, brutalist-leaning monochrome layout. Aims to convey professional authority, local trust, and high conversion without using cheap templated layouts or literal photos of air conditioning units. Uses dense grids and massive typography to eliminate unwanted 'lots of white space'.",
+  "colors": {
+    "background": "#FAFAFA",
+    "foreground": "#010101",
+    "primary": "#010101",
+    "primary_foreground": "#FAFAFA",
+    "secondary": "#E5E5E5",
+    "secondary_foreground": "#010101",
+    "accent": "#F5F5F5",
+    "accent_foreground": "#010101",
+    "destructive": "#ef4444",
+    "destructive_foreground": "#FAFAFA",
+    "border": "#E5E5E5",
+    "input": "#E5E5E5",
+    "ring": "#010101",
+    "notes": "Strict monochrome execution. No grey text that is hard to read. Text on light background MUST be #010101. Text on dark background MUST be #FAFAFA."
+  },
+  "typography": {
+    "heading_font": "Cabinet Grotesk",
+    "body_font": "Satoshi",
+    "rules": {
+      "h1": "text-5xl md:text-6xl tracking-tighter font-black",
+      "h2": "text-3xl md:text-4xl tracking-tight font-bold",
+      "h3": "text-2xl font-semibold",
+      "h4": "text-lg font-medium",
+      "body": "text-base md:text-lg leading-relaxed font-normal",
+      "overline": "text-xs tracking-[0.2em] uppercase font-bold",
+      "notes": "No all-caps for H1/H2. Maintain high readability. Large legible text at all times."
+    }
+  },
+  "spacing_and_layout": {
+    "grid_system": "Bento Grid (Mode A). Use col-span-full, col-span-4, col-span-8 to create asymmetric layouts. Do not center everything. Left-align dense content.",
+    "section_padding": "py-16 md:py-24",
+    "avoid_white_space": "User dislikes 'lots of white space'. Fill empty areas with large typography, overlapping imagery, and dense bento grids. Use edge-to-edge images and alternating #010101 backgrounds.",
+    "image_constraints": "max-h-[80vh] md:max-h-none on mobile."
+  },
+  "motion_interactions": {
+    "scrolling": "Lenis smooth scroll for premium momentum feel.",
+    "hover_states": "High contrast inversion. Background darkens, text lightens. Ensure focus states use ring-2.",
+    "animations": "Subtle Framer Motion entrance animations. Avoid overwhelming motion."
+  },
+  "components_strategy": {
+    "navigation": "Sticky crystal glass header (backdrop-blur-xl bg-[#FAFAFA]/80) with 1px border. Navigation links must be visible on desktop (no hamburger menu). CTAs on the right.",
+    "hero": "Asymmetric layout. Left: Massive pain-point focused headline ('Not just AC. Perfect Climate.'), strong 'Get Quote' CTA. Right: Abstract black/white wave texture or pristine room image. No AC units.",
+    "services_section": "Bento grid displaying AC Installation, Repairs, Maintenance, Ducted Systems. Hover reveals a pristine living room interior image. Concise, resolution-based wording. No long essays.",
+    "testimonials": "Marquee (react-fast-marquee) of Google Reviews. High contrast blocks showing 5 stars and local community feedback.",
+    "emergency_callout": "Full-width dark block (bg-[#010101] text-[#FAFAFA]) with 'Tracing Beam' effect. Emphasizes 24/7 reliability.",
+    "service_areas": "Shadcn Tabs layout. Tabs for Bunbury, Margaret River, Collie, Manjimup. Clicking a tab updates the displayed local SEO copy and local landscape image.",
+    "quote_form": "Shadcn Input/Form customized with sharp borders, no rounded corners, large text fields. Painless and conversion-driven.",
+    "footer": "Dark background (bg-[#010101]). Massive text 'DG Air Southwest'. Owner details, phone, email, and social links (Instagram/Facebook).",
+    "testing": "All interactive elements must have data-testid attributes."
+  },
+  "media": {
+    "icons_library": "@phosphor-icons/react",
+    "images": [
+      {
+        "category": "hero_texture",
+        "url": "https://images.unsplash.com/photo-1771015138462-373d8c1392e7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwxfHxibGFjayUyMGFuZCUyMHdoaXRlJTIwYWJzdHJhY3QlMjB3YXZlJTIwdGV4dHVyZXxlbnwwfHx8fDE3NzU5NTgxMzV8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract black and white wavy lines"
+      },
+      {
+        "category": "service_installation",
+        "url": "https://images.unsplash.com/photo-1762529716272-b316f61502e7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBicmlnaHQlMjBjb21mb3J0YWJsZSUyMGxpdmluZyUyMHJvb20lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NzU5NTgxMjN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Modern comfortable living room interior"
+      },
+      {
+        "category": "service_maintenance",
+        "url": "https://images.unsplash.com/photo-1758448511421-debb41f3e621?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBicmlnaHQlMjBjb21mb3J0YWJsZSUyMGxpdmluZyUyMHJvb20lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NzU5NTgxMjN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Modern bright comfortable living room interior"
+      },
+      {
+        "category": "community_trust",
+        "url": "https://images.unsplash.com/photo-1757032542921-a465d94a622c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAxODF8MHwxfHNlYXJjaHwxfHxhdXN0cmFsaWFuJTIwbG9jYWwlMjBzcG9ydHMlMjBmaWVsZCUyMGNvbW11bml0eXxlbnwwfHx8fDE3NzU5NTgxMjN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Australian local sports field community"
+      },
+      {
+        "category": "location_landscape",
+        "url": "https://images.unsplash.com/photo-1621769166090-3a40fec15272?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxidW5idXJ5JTIwd2VzdGVybiUyMGF1c3RyYWxpYSUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3NzU5NTgxMzV8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Bunbury western australia landscape"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Execute the #010101 and #FAFAFA colors strictly. No low-contrast grey text.",
+    "DO NOT render actual images of Air Conditioners. Use the provided pristine home interiors and textures.",
+    "Since the user dislikes 'lots of white space', ensure layouts are dense and structured. Use full-width background colors (alternating between #010101 and #FAFAFA), overlapping bento grids, large text, and edge-to-edge images to fill visual voids without causing clutter.",
+    "Do NOT use HTML `<select>` or standard `<input type='date'>`. Use Shadcn UI components.",
+    "Place Social Links strictly in the Footer, not in the top navigation.",
+    "Include 'data-testid' on all buttons, links, and forms.",
+    "Use Lenis for smooth scrolling.",
+    "Use react-fast-marquee for the Google reviews section."
+  ]
+}
