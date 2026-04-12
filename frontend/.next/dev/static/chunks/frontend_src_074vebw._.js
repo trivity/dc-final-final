@@ -104,10 +104,10 @@ function HeroSection() {
     var _useScrollReveal = (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f40$swc$2f$helpers$2f$esm$2f$_sliced_to_array$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["_"])((0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$src$2f$hooks$2f$useScrollReveal$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useScrollReveal"])(), 2), ref = _useScrollReveal[0], isVisible = _useScrollReveal[1];
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         "data-testid": "hero-section",
-        className: "relative min-h-screen flex items-center bg-[#FAFAFA] pt-20 overflow-hidden",
+        className: "relative min-h-screen flex items-center bg-white pt-20 overflow-hidden",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute top-0 right-0 w-[45%] h-full hidden lg:flex items-center justify-center bg-[#FAFAFA]",
+                className: "absolute top-0 right-0 w-[45%] h-full hidden lg:flex items-center justify-center",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("video", {
                     autoPlay: true,
                     loop: true,
