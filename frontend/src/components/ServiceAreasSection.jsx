@@ -101,7 +101,7 @@ export default function ServiceAreasSection() {
                   <div className="aspect-[4/3] overflow-hidden">
                     <img
                       src={region.image}
-                      alt={`${region.label} area`}
+                      alt={`Air conditioning service ${region.label} South West WA`}
                       className={`w-full h-full object-cover ${region.imagePosition || ""}`}
                     />
                   </div>

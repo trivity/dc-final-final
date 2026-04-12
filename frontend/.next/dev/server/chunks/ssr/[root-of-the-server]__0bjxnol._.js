@@ -55,12 +55,16 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$src$2f$component
 ;
 ;
 const metadata = {
-    title: "Contact Us | DG Air Southwest - Get a Free Quote"
+    title: "Contact DG Air Southwest | Get a Free AC Quote in Bunbury WA",
+    description: "Get a free air conditioning quote from DG Air Southwest in Bunbury WA 6230. Call 0407 719 208 or fill out our online form. Servicing Bunbury, Margaret River, Collie, Manjimup & the entire South West.",
+    alternates: {
+        canonical: "https://dgairsouthwest.com.au/contact"
+    }
 };
 function ContactPage() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$src$2f$components$2f$pages$2f$ContactPageContent$2e$jsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
         fileName: "[project]/frontend/src/app/contact/page.js",
-        lineNumber: 8,
+        lineNumber: 11,
         columnNumber: 10
     }, this);
 }

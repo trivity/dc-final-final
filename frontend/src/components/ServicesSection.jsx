@@ -10,6 +10,7 @@ const SERVICES = [
     title: "AC Installation",
     description: "New systems fitted right, the first time. Split, multi-split, and ducted solutions for any space.",
     image: "/images/harder-work.jpg",
+    alt: "DG Air Southwest technician installing air conditioning system in Bunbury WA",
     span: "md:col-span-7",
   },
   {
@@ -17,6 +18,7 @@ const SERVICES = [
     title: "AC Repairs",
     description: "Fast diagnosis. Lasting fixes. We get your comfort back on track.",
     image: "/images/aircon-working.webp",
+    alt: "Air conditioning repair service in Bunbury South West WA",
     span: "md:col-span-5",
   },
   {
@@ -24,6 +26,7 @@ const SERVICES = [
     title: "Maintenance & Servicing",
     description: "Keep your system running at peak performance. Regular servicing prevents costly breakdowns.",
     image: "/images/airco-filters.jpg",
+    alt: "AC filter cleaning and maintenance service Bunbury WA",
     span: "md:col-span-5",
   },
   {
@@ -31,6 +34,7 @@ const SERVICES = [
     title: "Ducted Systems",
     description: "Whole-home comfort, designed and installed. Seamless climate control for every room.",
     image: "/images/outside-airco-unit.jpg",
+    alt: "Ducted air conditioning outdoor unit installation South West WA",
     span: "md:col-span-7",
   },
 ];
@@ -69,7 +73,7 @@ export default function ServicesSection() {
               {/* Hover image */}
               <img
                 src={service.image}
-                alt=""
+                alt={service.alt}
                 className="service-card-img absolute inset-0 w-full h-full object-cover"
               />
               <div className="relative z-10">

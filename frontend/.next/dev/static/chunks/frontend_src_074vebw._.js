@@ -355,6 +355,7 @@ var SERVICES = [
         title: "AC Installation",
         description: "New systems fitted right, the first time. Split, multi-split, and ducted solutions for any space.",
         image: "/images/harder-work.jpg",
+        alt: "DG Air Southwest technician installing air conditioning system in Bunbury WA",
         span: "md:col-span-7"
     },
     {
@@ -362,6 +363,7 @@ var SERVICES = [
         title: "AC Repairs",
         description: "Fast diagnosis. Lasting fixes. We get your comfort back on track.",
         image: "/images/aircon-working.webp",
+        alt: "Air conditioning repair service in Bunbury South West WA",
         span: "md:col-span-5"
     },
     {
@@ -369,6 +371,7 @@ var SERVICES = [
         title: "Maintenance & Servicing",
         description: "Keep your system running at peak performance. Regular servicing prevents costly breakdowns.",
         image: "/images/airco-filters.jpg",
+        alt: "AC filter cleaning and maintenance service Bunbury WA",
         span: "md:col-span-5"
     },
     {
@@ -376,6 +379,7 @@ var SERVICES = [
         title: "Ducted Systems",
         description: "Whole-home comfort, designed and installed. Seamless climate control for every room.",
         image: "/images/outside-airco-unit.jpg",
+        alt: "Ducted air conditioning outdoor unit installation South West WA",
         span: "md:col-span-7"
     }
 ];
@@ -395,7 +399,7 @@ function ServicesSection() {
                     children: "What We Do"
                 }, void 0, false, {
                     fileName: "[project]/frontend/src/components/ServicesSection.jsx",
-                    lineNumber: 48,
+                    lineNumber: 52,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -403,7 +407,7 @@ function ServicesSection() {
                     children: "Services"
                 }, void 0, false, {
                     fileName: "[project]/frontend/src/components/ServicesSection.jsx",
-                    lineNumber: 51,
+                    lineNumber: 55,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -416,11 +420,11 @@ function ServicesSection() {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                                     src: service.image,
-                                    alt: "",
+                                    alt: service.alt,
                                     className: "service-card-img absolute inset-0 w-full h-full object-cover"
                                 }, void 0, false, {
                                     fileName: "[project]/frontend/src/components/ServicesSection.jsx",
-                                    lineNumber: 70,
+                                    lineNumber: 74,
                                     columnNumber: 15
                                 }, _this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -434,20 +438,20 @@ function ServicesSection() {
                                                     children: service.title
                                                 }, void 0, false, {
                                                     fileName: "[project]/frontend/src/components/ServicesSection.jsx",
-                                                    lineNumber: 77,
+                                                    lineNumber: 81,
                                                     columnNumber: 19
                                                 }, _this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$up$2d$right$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowUpRight$3e$__["ArrowUpRight"], {
                                                     className: "w-5 h-5 text-[#FAFAFA]/50 group-hover:text-[#FAFAFA] transition-colors flex-shrink-0 mt-1"
                                                 }, void 0, false, {
                                                     fileName: "[project]/frontend/src/components/ServicesSection.jsx",
-                                                    lineNumber: 80,
+                                                    lineNumber: 84,
                                                     columnNumber: 19
                                                 }, _this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/frontend/src/components/ServicesSection.jsx",
-                                            lineNumber: 76,
+                                            lineNumber: 80,
                                             columnNumber: 17
                                         }, _this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -455,36 +459,36 @@ function ServicesSection() {
                                             children: service.description
                                         }, void 0, false, {
                                             fileName: "[project]/frontend/src/components/ServicesSection.jsx",
-                                            lineNumber: 82,
+                                            lineNumber: 86,
                                             columnNumber: 17
                                         }, _this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/frontend/src/components/ServicesSection.jsx",
-                                    lineNumber: 75,
+                                    lineNumber: 79,
                                     columnNumber: 15
                                 }, _this)
                             ]
                         }, service.id, true, {
                             fileName: "[project]/frontend/src/components/ServicesSection.jsx",
-                            lineNumber: 61,
+                            lineNumber: 65,
                             columnNumber: 13
                         }, _this);
                     })
                 }, void 0, false, {
                     fileName: "[project]/frontend/src/components/ServicesSection.jsx",
-                    lineNumber: 59,
+                    lineNumber: 63,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/frontend/src/components/ServicesSection.jsx",
-            lineNumber: 47,
+            lineNumber: 51,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/frontend/src/components/ServicesSection.jsx",
-        lineNumber: 42,
+        lineNumber: 46,
         columnNumber: 5
     }, this);
 }
@@ -1181,7 +1185,7 @@ function ServiceAreasSection() {
                                                 className: "aspect-[4/3] overflow-hidden",
                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$frontend$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                                                     src: region.image,
-                                                    alt: "".concat(region.label, " area"),
+                                                    alt: "Air conditioning service ".concat(region.label, " South West WA"),
                                                     className: "w-full h-full object-cover ".concat(region.imagePosition || "")
                                                 }, void 0, false, {
                                                     fileName: "[project]/frontend/src/components/ServiceAreasSection.jsx",
