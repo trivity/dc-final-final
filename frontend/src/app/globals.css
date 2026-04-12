@@ -1,0 +1,67 @@
+@import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@100,200,300,400,500,600,700,800,900&f[]=satoshi@300,400,500,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    margin: 0;
+    font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+}
+
+@layer base {
+    :root {
+        --background: 0 0% 98%;
+        --foreground: 0 0% 0.4%;
+        --card: 0 0% 98%;
+        --card-foreground: 0 0% 0.4%;
+        --popover: 0 0% 98%;
+        --popover-foreground: 0 0% 0.4%;
+        --primary: 0 0% 0.4%;
+        --primary-foreground: 0 0% 98%;
+        --secondary: 0 0% 89.8%;
+        --secondary-foreground: 0 0% 0.4%;
+        --muted: 0 0% 96.1%;
+        --muted-foreground: 0 0% 40%;
+        --accent: 0 0% 96.1%;
+        --accent-foreground: 0 0% 0.4%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 0 0% 89.8%;
+        --input: 0 0% 89.8%;
+        --ring: 0 0% 0.4%;
+        --radius: 0.5rem;
+    }
+}
+
+@layer base {
+    * { @apply border-border; }
+    body { @apply bg-background text-foreground; }
+}
+
+/* Custom animations */
+.font-heading { font-family: 'Cabinet Grotesk', sans-serif; }
+
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+.marquee-track:hover { animation-play-state: paused; }
+
+.service-card-img { opacity: 0; transition: opacity 0.4s ease; }
+.service-card:hover .service-card-img { opacity: 0.15; }
+
+.cta-btn { transition: background-color 0.2s ease, transform 0.15s ease; }
+.cta-btn:hover { transform: translateY(-1px); }
+.cta-btn:active { transform: translateY(0); }
+
+.glass-header { -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); }
+
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
+.stagger-6 { animation-delay: 0.6s; }

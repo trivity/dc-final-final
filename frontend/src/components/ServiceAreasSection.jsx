@@ -1,3 +1,6 @@
+"use client";
+
+
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "./ui/tabs";
 import { useScrollReveal } from "../hooks/useScrollReveal";
 

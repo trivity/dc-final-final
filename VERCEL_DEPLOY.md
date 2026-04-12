@@ -1,65 +1,61 @@
-# DG Air Southwest - Vercel Deployment Guide
+# DG Air Southwest - Vercel Deployment Guide (Next.js)
 
-## Project Structure (Vercel-Ready)
+## Project Structure
 ```
-/
-├── api/
-│   └── index.py           # FastAPI serverless function (all /api/* routes)
-├── frontend/
-│   ├── src/               # React source code
-│   ├── public/            # Static assets (images, video)
-│   └── package.json
-├── vercel.json            # Vercel configuration
-├── requirements.txt       # Python dependencies for API
-└── VERCEL_DEPLOY.md       # This file
+frontend/
+├── src/
+│   ├── app/
+│   │   ├── layout.js           # Root layout (Navbar, Footer, SEO)
+│   │   ├── globals.css         # Global styles + Tailwind
+│   │   ├── page.js             # Home page
+│   │   ├── services/page.js    # Services page
+│   │   ├── about/page.js       # About page
+│   │   ├── contact/page.js     # Contact page
+│   │   └── api/
+│   │       ├── quotes/route.js # POST/GET /api/quotes
+│   │       └── contact/route.js# POST/GET /api/contact
+│   ├── components/             # All UI components
+│   ├── hooks/                  # Custom hooks
+│   └── lib/
+│       └── mongodb.js          # MongoDB connection
+├── public/images/              # All static images, logo, video
+├── next.config.js
+├── tailwind.config.js
+├── package.json
+└── vercel.json
 ```
 
 ## Deploy to Vercel
 
-### 1. Prerequisites
-- A [Vercel account](https://vercel.com)
-- A [MongoDB Atlas](https://www.mongodb.com/atlas) cluster (free tier works)
-- Git repository (GitHub/GitLab/Bitbucket)
-
-### 2. Push to Git
+### 1. Push to Git
 ```bash
 git init
 git add .
-git commit -m "DG Air Southwest website"
+git commit -m "DG Air Southwest - Next.js"
 git remote add origin <your-repo-url>
 git push -u origin main
 ```
 
-### 3. Import to Vercel
+### 2. Import to Vercel
 1. Go to [vercel.com/new](https://vercel.com/new)
-2. Import your Git repository
-3. Vercel will auto-detect the `vercel.json` configuration
+2. Import your repository
+3. **Root Directory**: Set to `frontend`
+4. **Framework Preset**: Next.js (auto-detected)
+5. No build/output overrides needed
 
-### 4. Set Environment Variables
-In Vercel Project Settings → Environment Variables, add:
+### 3. Environment Variables
+Add in Vercel dashboard → Settings → Environment Variables:
 
-| Variable | Value | Example |
-|----------|-------|---------|
-| `MONGO_URL` | Your MongoDB Atlas connection string | `mongodb+srv://user:pass@cluster.mongodb.net` |
-| `DB_NAME` | Database name | `dg_air_southwest` |
-| `REACT_APP_BACKEND_URL` | Leave **empty** (same domain) | `` |
+| Variable | Value |
+|----------|-------|
+| `MONGO_URL` | `mongodb+srv://user:pass@cluster.mongodb.net` (MongoDB Atlas) |
+| `DB_NAME` | `dg_air_southwest` |
 
-### 5. Deploy
-Click **Deploy**. Vercel will:
-- Build the React frontend (`yarn build`)
-- Deploy the Python API as a serverless function
-- Serve static files from the React build output
+### 4. Deploy
+Click **Deploy**. Done!
 
-### 6. Custom Domain (Optional)
-In Vercel Project Settings → Domains, add your domain (e.g., `dgairsouthwest.com.au`).
-
-## How It Works
-- **Frontend**: React app built as static files, served by Vercel's CDN
-- **API**: FastAPI runs as a single serverless function, handling all `/api/*` routes
-- **Database**: MongoDB Atlas (cloud) - connection is lazy-initialized per invocation
-- **Images/Video**: Served as static assets from `/public/images/`
-
-## Environment Variable Notes
-- `REACT_APP_BACKEND_URL` should be **empty** on Vercel (API is same domain)
-- `MONGO_URL` must point to a cloud MongoDB (Atlas), not localhost
-- Both variables must be set in Vercel dashboard, not in `.env` files
+## Notes
+- API routes are built into Next.js — no separate backend needed
+- MongoDB connection is reused across serverless invocations
+- Static images are served from Vercel's CDN automatically
+- `REACT_APP_BACKEND_URL` is no longer needed (API is same-origin)

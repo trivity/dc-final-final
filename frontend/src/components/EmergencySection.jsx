@@ -1,3 +1,6 @@
+"use client";
+
+
 import { Phone, Clock } from "lucide-react";
 import { Button } from "./ui/button";
 import { useScrollReveal } from "../hooks/useScrollReveal";

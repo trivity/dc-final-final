@@ -1,4 +1,6 @@
-import { Link } from "react-router-dom";
+"use client";
+
+import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { useScrollReveal } from "../hooks/useScrollReveal";
 
@@ -58,7 +60,7 @@ export default function ServicesSection() {
           {SERVICES.map((service, idx) => (
             <Link
               key={service.id}
-              to={`/services#${service.id}`}
+              href={`/services#${service.id}`}
               data-testid={`service-card-${service.id}`}
               className={`service-card group relative ${service.span} bg-[#010101] p-8 md:p-10 min-h-[220px] flex flex-col justify-end overflow-hidden transition-all hover:scale-[1.01] ${
                 isVisible ? `animate-fade-up stagger-${idx + 1}` : "opacity-0"

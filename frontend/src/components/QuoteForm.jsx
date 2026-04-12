@@ -1,5 +1,6 @@
+"use client";
+
 import { useState } from "react";
-import axios from "axios";
 import { toast } from "sonner";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
@@ -13,8 +14,6 @@ import {
 } from "./ui/select";
 import { useScrollReveal } from "../hooks/useScrollReveal";
 import { ArrowRight, Loader2 } from "lucide-react";
-
-const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 
 const SERVICES = [
   "AC Installation",
@@ -48,7 +47,11 @@ export default function QuoteForm({ variant = "default" }) {
     }
     setLoading(true);
     try {
-      await axios.post(`${API}/quotes`, form);
+      await fetch("/api/quotes", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
       toast.success("Quote request submitted! We'll be in touch shortly.");
       setForm({ name: "", phone: "", suburb: "", service: "", message: "" });
     } catch (err) {

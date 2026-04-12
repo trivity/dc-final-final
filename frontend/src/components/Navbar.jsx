@@ -1,5 +1,8 @@
+"use client";
+
 import { useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Button } from "./ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "./ui/sheet";
 import { Menu, Phone } from "lucide-react";
@@ -13,7 +16,7 @@ const NAV_LINKS = [
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-  const location = useLocation();
+  const pathname = usePathname();
 
   return (
     <header
@@ -22,7 +25,7 @@ export default function Navbar() {
     >
       <nav className="max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-between h-16 md:h-20">
         <Link
-          to="/"
+          href="/"
           data-testid="nav-logo"
           className="font-heading font-black text-xl md:text-2xl text-[#010101] tracking-tight"
         >
@@ -33,12 +36,10 @@ export default function Navbar() {
           {NAV_LINKS.map((link) => (
             <Link
               key={link.href}
-              to={link.href}
+              href={link.href}
               data-testid={`nav-link-${link.label.toLowerCase()}`}
               className={`text-sm font-medium tracking-wide transition-colors hover:text-[#010101] ${
-                location.pathname === link.href
-                  ? "text-[#010101]"
-                  : "text-[#010101]/60"
+                pathname === link.href ? "text-[#010101]" : "text-[#010101]/60"
               }`}
             >
               {link.label}
@@ -47,19 +48,12 @@ export default function Navbar() {
         </div>
 
         <div className="hidden md:flex items-center gap-4">
-          <a
-            href="tel:+61407719208"
-            data-testid="nav-phone"
-            className="flex items-center gap-2 text-sm font-medium text-[#010101]"
-          >
+          <a href="tel:+61407719208" data-testid="nav-phone" className="flex items-center gap-2 text-sm font-medium text-[#010101]">
             <Phone className="w-4 h-4" />
             0407 719 208
           </a>
-          <Link to="/contact">
-            <Button
-              data-testid="nav-cta-quote"
-              className="cta-btn bg-[#010101] text-[#FAFAFA] hover:bg-[#010101]/90 font-medium px-6"
-            >
+          <Link href="/contact">
+            <Button data-testid="nav-cta-quote" className="cta-btn bg-[#010101] text-[#FAFAFA] hover:bg-[#010101]/90 font-medium px-6">
               Get a Free Quote
             </Button>
           </Link>
@@ -74,28 +68,17 @@ export default function Navbar() {
           <SheetContent side="right" className="bg-[#FAFAFA] border-[#E5E5E5]">
             <div className="flex flex-col gap-6 mt-10">
               {NAV_LINKS.map((link) => (
-                <Link
-                  key={link.href}
-                  to={link.href}
-                  onClick={() => setOpen(false)}
+                <Link key={link.href} href={link.href} onClick={() => setOpen(false)}
                   data-testid={`nav-mobile-link-${link.label.toLowerCase()}`}
-                  className="text-lg font-medium text-[#010101] font-heading"
-                >
+                  className="text-lg font-medium text-[#010101] font-heading">
                   {link.label}
                 </Link>
               ))}
-              <a
-                href="tel:+61407719208"
-                className="flex items-center gap-2 text-lg font-medium text-[#010101]"
-              >
-                <Phone className="w-5 h-5" />
-                0407 719 208
+              <a href="tel:+61407719208" className="flex items-center gap-2 text-lg font-medium text-[#010101]">
+                <Phone className="w-5 h-5" /> 0407 719 208
               </a>
-              <Link to="/contact" onClick={() => setOpen(false)}>
-                <Button
-                  data-testid="nav-mobile-cta"
-                  className="w-full bg-[#010101] text-[#FAFAFA] font-medium"
-                >
+              <Link href="/contact" onClick={() => setOpen(false)}>
+                <Button data-testid="nav-mobile-cta" className="w-full bg-[#010101] text-[#FAFAFA] font-medium">
                   Get a Free Quote
                 </Button>
               </Link>

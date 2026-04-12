@@ -1,3 +1,6 @@
+"use client";
+
+
 import { Star } from "lucide-react";
 import { useScrollReveal } from "../hooks/useScrollReveal";
 
