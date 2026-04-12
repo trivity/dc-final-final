@@ -18,14 +18,19 @@ export default function HeroSection() {
       data-testid="hero-section"
       className="relative min-h-screen flex items-center bg-[#FAFAFA] pt-20 overflow-hidden"
     >
-      {/* Background - owner photo */}
-      <div className="absolute top-0 right-0 w-1/2 h-full hidden lg:block">
-        <img
-          src="/images/owner-with-aircon.webp"
-          alt="Dylan from DG Air Southwest"
-          className="w-full h-full object-cover opacity-30"
-        />
-        <div className="absolute inset-0 bg-gradient-to-l from-transparent to-[#FAFAFA]" />
+      {/* Desktop video - right side */}
+      <div className="absolute top-0 right-0 w-[45%] h-full hidden lg:flex items-center justify-center bg-[#F5F5F5]">
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          data-testid="hero-video"
+          poster="/images/owner-with-aircon.webp"
+          className="w-full h-full object-contain"
+        >
+          <source src="/images/hero-video.mp4" type="video/mp4" />
+        </video>
       </div>
 
       <div ref={ref} className="relative max-w-7xl mx-auto px-4 md:px-8 w-full py-16 md:py-0">
@@ -106,14 +111,18 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* Right side: Image for mobile/tablet */}
+          {/* Right side: Video for mobile/tablet */}
           <div className="lg:col-span-5 lg:hidden">
             <div className="relative aspect-[4/3] rounded-lg overflow-hidden">
-              <img
-                src="/images/owner-with-aircon.webp"
-                alt="Dylan from DG Air Southwest at work"
+              <video
+                autoPlay
+                loop
+                muted
+                playsInline
                 className="w-full h-full object-cover"
-              />
+              >
+                <source src="/images/hero-video.mp4" type="video/mp4" />
+              </video>
             </div>
           </div>
         </div>
