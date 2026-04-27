@@ -50,7 +50,7 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-4">
           <a href="tel:+61407719208" data-testid="nav-phone" className="flex items-center gap-2 text-sm font-medium text-[#010101]">
             <Phone className="w-4 h-4" />
-            0407 719 208
+            +61407719208
           </a>
           <Link href="/contact">
             <Button data-testid="nav-cta-quote" className="cta-btn bg-[#010101] text-[#FAFAFA] hover:bg-[#010101]/90 font-medium px-6">
@@ -75,7 +75,7 @@ export default function Navbar() {
                 </Link>
               ))}
               <a href="tel:+61407719208" className="flex items-center gap-2 text-lg font-medium text-[#010101]">
-                <Phone className="w-5 h-5" /> 0407 719 208
+                <Phone className="w-5 h-5" /> +61407719208
               </a>
               <Link href="/contact" onClick={() => setOpen(false)}>
                 <Button data-testid="nav-mobile-cta" className="w-full bg-[#010101] text-[#FAFAFA] font-medium">

@@ -28,7 +28,7 @@ export default function Footer() {
             <h3 className="font-heading font-bold text-sm tracking-[0.15em] uppercase mb-6 text-[#FAFAFA]/50">Get in Touch</h3>
             <div className="flex flex-col gap-4">
               <a href="tel:+61407719208" data-testid="footer-phone" className="flex items-center gap-3 text-[#FAFAFA]/70 hover:text-[#FAFAFA] transition-colors">
-                <Phone className="w-4 h-4 flex-shrink-0" /> 0407 719 208
+                <Phone className="w-4 h-4 flex-shrink-0" /> +61407719208
               </a>
               <a href="mailto:dgairsw@gmail.com" data-testid="footer-email" className="flex items-center gap-3 text-[#FAFAFA]/70 hover:text-[#FAFAFA] transition-colors">
                 <Mail className="w-4 h-4 flex-shrink-0" /> dgairsw@gmail.com
