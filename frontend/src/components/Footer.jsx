@@ -16,7 +16,7 @@ export default function Footer() {
           <div className="md:col-span-3">
             <h3 className="font-heading font-bold text-sm tracking-[0.15em] uppercase mb-6 text-[#FAFAFA]/50">Navigation</h3>
             <div className="flex flex-col gap-3">
-              {[{ href: "/", label: "Home" }, { href: "/services", label: "Services" }, { href: "/about", label: "About Us" }, { href: "/contact", label: "Contact" }].map((link) => (
+              {[{ href: "/", label: "Home" }, { href: "/services", label: "Services" }, { href: "/about", label: "About Us" }, { href: "/faq", label: "FAQ" }, { href: "/contact", label: "Contact" }].map((link) => (
                 <Link key={link.href} href={link.href} data-testid={`footer-link-${link.label.toLowerCase().replace(/\s/g, '-')}`}
                   className="text-[#FAFAFA]/70 hover:text-[#FAFAFA] transition-colors text-base">
                   {link.label}
@@ -35,7 +35,7 @@ export default function Footer() {
               </a>
               <div className="flex items-start gap-3 text-[#FAFAFA]/70">
                 <MapPin className="w-4 h-4 flex-shrink-0 mt-0.5" />
-                <span>1/5 Mummery Crescent,<br />East Bunbury, WA 6230</span>
+                <span>69 Spencer Street,<br />Bunbury, WA, 6230</span>
               </div>
             </div>
           </div>

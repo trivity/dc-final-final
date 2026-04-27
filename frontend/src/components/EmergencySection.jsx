@@ -1,7 +1,6 @@
 "use client";
 
-
-import { Phone, Clock } from "lucide-react";
+import { Phone } from "lucide-react";
 import { Button } from "./ui/button";
 import { useScrollReveal } from "../hooks/useScrollReveal";
 
@@ -18,9 +17,8 @@ export default function EmergencySection() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
           <div className="md:col-span-8">
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-3 h-3 rounded-full bg-red-500 animate-pulse" />
               <p className="text-xs tracking-[0.2em] uppercase font-bold text-[#FAFAFA]/60">
-                24/7 Emergency Callout
+                South West&apos;s Go-To Aircon Team
               </p>
             </div>
             <h2
@@ -28,17 +26,16 @@ export default function EmergencySection() {
                 "animate-fade-up"
               }`}
             >
-              When your AC breaks down
+              Need your AC sorted?
               <br className="hidden sm:block" />
-              at 2am, we answer.
+              We&apos;re the team to call.
             </h2>
             <p
               className={`text-[#FAFAFA]/70 text-base md:text-lg leading-relaxed max-w-xl ${
                 "animate-fade-up stagger-1"
               }`}
             >
-              South West summers are unforgiving. Don't suffer through the heat.
-              Our emergency team is on standby around the clock to get your system running again.
+              From installations to repairs and servicing, DG Air Southwest delivers reliable air conditioning solutions across Bunbury and the South West. Local expertise you can count on.
             </p>
           </div>
 
@@ -49,13 +46,9 @@ export default function EmergencySection() {
                 className="cta-btn w-full bg-[#FAFAFA] text-[#010101] hover:bg-[#FAFAFA]/90 font-medium px-8 py-6 text-base"
               >
                 <Phone className="w-4 h-4 mr-2" />
-                Call Now: 0407 719 208
+                Call Now: +61407719208
               </Button>
             </a>
-            <div className="flex items-center gap-2 text-[#FAFAFA]/50 text-sm justify-center">
-              <Clock className="w-4 h-4" />
-              <span>Average response time: under 1 hour</span>
-            </div>
           </div>
         </div>
       </div>

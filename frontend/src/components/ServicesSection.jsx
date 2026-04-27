@@ -37,6 +37,14 @@ const SERVICES = [
     alt: "Ducted air conditioning outdoor unit installation South West WA",
     span: "md:col-span-7",
   },
+  {
+    id: "airtouch5",
+    title: "AirTouch 5",
+    description: "We install AirTouch 5 systems to give homeowners better control over their ducted air conditioning. With smart zone management and advanced control features, it's an easy way to improve comfort, convenience, and energy efficiency throughout the home.",
+    image: "/images/outside-airco-unit.jpg",
+    alt: "AirTouch 5 smart air conditioning control system installation South West WA",
+    span: "md:col-span-12",
+  },
 ];
 
 export default function ServicesSection() {

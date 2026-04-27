@@ -10,7 +10,7 @@ export const metadata = {
     template: "%s | DG Air Southwest",
   },
   description:
-    "DG Air Southwest — Bunbury's trusted family-run air conditioning specialists. AC installation, repairs, maintenance & ducted systems across Bunbury, Margaret River, Collie & South West WA. 24/7 emergency callout. 50+ five-star Google reviews. Call 0407 719 208.",
+    "DG Air Southwest — Bunbury's trusted family-run air conditioning specialists. AC installation, repairs, maintenance & ducted systems across Bunbury, Margaret River, Collie & South West WA. 50+ five-star Google reviews. Call +61407719208.",
   keywords: [
     "air conditioning Bunbury",
     "AC installation Bunbury WA",
@@ -18,7 +18,7 @@ export const metadata = {
     "AC maintenance South West WA",
     "ducted air conditioning Bunbury",
     "split system installation Bunbury",
-    "emergency AC repair Bunbury",
+    "AirTouch 5 installation Bunbury",
     "HVAC Bunbury WA 6230",
     "air conditioning Margaret River",
     "AC service Collie WA",
@@ -27,7 +27,7 @@ export const metadata = {
     "air conditioning Dalyellup",
     "AC repair Australind",
     "ducted system installation South West",
-    "air conditioning East Bunbury",
+    "air conditioning Donnybrook",
     "DG Air Southwest",
     "air conditioning company Bunbury",
     "best AC installer Bunbury",
@@ -48,7 +48,7 @@ export const metadata = {
     siteName: "DG Air Southwest",
     title: "DG Air Southwest | Air Conditioning Bunbury WA 6230",
     description:
-      "Bunbury's trusted family-run air conditioning specialists. Installation, repairs, maintenance & 24/7 emergency callout across the South West. Call 0407 719 208.",
+      "Bunbury's trusted family-run air conditioning specialists. Installation, repairs, maintenance & ducted systems across the South West. Call +61407719208.",
     images: [
       {
         url: "/images/meet-the-team.webp",
@@ -62,7 +62,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "DG Air Southwest | Air Conditioning Bunbury WA",
     description:
-      "Local, family-run AC specialists in Bunbury & South West WA. Installation, repairs, maintenance. 24/7 emergency. Call 0407 719 208.",
+      "Local, family-run AC specialists in Bunbury & South West WA. Installation, repairs, maintenance. Call +61407719208.",
     images: ["/images/meet-the-team.webp"],
   },
   robots: {
@@ -105,8 +105,8 @@ function LocalBusinessSchema() {
     email: "dgairsw@gmail.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "1/5 Mummery Crescent",
-      addressLocality: "East Bunbury",
+      streetAddress: "69 Spencer Street",
+      addressLocality: "Bunbury",
       addressRegion: "WA",
       postalCode: "6230",
       addressCountry: "AU",
@@ -126,13 +126,14 @@ function LocalBusinessSchema() {
       { "@type": "City", name: "Dalyellup", addressRegion: "WA" },
       { "@type": "City", name: "Pemberton", addressRegion: "WA" },
       { "@type": "City", name: "Nannup", addressRegion: "WA" },
+      { "@type": "City", name: "Donnybrook", addressRegion: "WA" },
     ],
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
         opens: "07:00",
-        closes: "18:00",
+        closes: "16:00",
       },
     ],
     priceRange: "$$",
@@ -165,7 +166,7 @@ function LocalBusinessSchema() {
           itemOffered: {
             "@type": "Service",
             name: "AC Repair",
-            description: "Same-day and emergency air conditioning repair for all brands and system types.",
+            description: "Same-day air conditioning repair for all brands and system types.",
           },
         },
         {
@@ -182,6 +183,14 @@ function LocalBusinessSchema() {
             "@type": "Service",
             name: "Ducted Systems",
             description: "Complete ducted air conditioning design, supply, and installation with zone control.",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "AirTouch 5",
+            description: "AirTouch 5 smart zone control installation for ducted air conditioning systems.",
           },
         },
       ],

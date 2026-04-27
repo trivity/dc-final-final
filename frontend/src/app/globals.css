@@ -48,8 +48,6 @@ body {
 .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .reveal.visible { opacity: 1; transform: translateY(0); }
 
-.marquee-track:hover { animation-play-state: paused; }
-
 .service-card-img { opacity: 0; transition: opacity 0.4s ease; }
 .service-card:hover .service-card-img { opacity: 0.15; }
 

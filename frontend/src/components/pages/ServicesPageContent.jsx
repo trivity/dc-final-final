@@ -31,7 +31,7 @@ const SERVICES_DATA = [
     description:
       "AC not cooling? Making strange noises? Leaking water? We diagnose and repair all types of air conditioning systems quickly and affordably. Our team carries common parts on the van so most repairs are completed on the first visit.",
     includes: [
-      "Same-day and emergency repair service",
+      "Same-day repair service",
       "All brands and system types",
       "Transparent pricing - no surprises",
       "Common parts carried on-van",
@@ -69,6 +69,22 @@ const SERVICES_DATA = [
       "Supply and installation of all components",
       "Integration with smart home controls",
       "Ongoing maintenance plans available",
+    ],
+    image: "/images/outside-airco-unit.jpg",
+  },
+  {
+    id: "airtouch5",
+    title: "AirTouch 5",
+    tagline: "Smart control for your ducted system.",
+    description:
+      "We install AirTouch 5 systems to give homeowners better control over their ducted air conditioning. With smart zone management and advanced control features, it's an easy way to improve comfort, convenience, and energy efficiency throughout the home.",
+    includes: [
+      "AirTouch 5 installation",
+      "Zoned airflow control",
+      "Connection to compatible systems",
+      "Touchscreen setup",
+      "Remote app access",
+      "Testing and handover",
     ],
     image: "/images/outside-airco-unit.jpg",
   },

@@ -1,6 +1,6 @@
 "use client";
 
-
+import { useRef, useState, useEffect, useCallback } from "react";
 import { Star } from "lucide-react";
 import { useScrollReveal } from "../hooks/useScrollReveal";
 
@@ -13,7 +13,7 @@ const REVIEWS = [
   {
     name: "Mark T.",
     location: "Eaton",
-    text: "Called for an emergency repair on a 40-degree day. They were here within the hour. Absolute lifesavers!",
+    text: "Called for a repair on a 40-degree day. They were here within the hour. Absolute lifesavers!",
   },
   {
     name: "Lisa K.",
@@ -41,7 +41,7 @@ function ReviewCard({ review }) {
   return (
     <div
       data-testid={`review-card-${review.name.replace(/\s/g, '-').toLowerCase()}`}
-      className="flex-shrink-0 w-[340px] bg-[#FAFAFA] border border-[#E5E5E5] p-6 mx-3"
+      className="flex-shrink-0 w-[340px] bg-[#FAFAFA] border border-[#E5E5E5] p-6 mx-3 select-none"
     >
       <div className="flex gap-1 mb-3">
         {[...Array(5)].map((_, i) => (
@@ -49,7 +49,7 @@ function ReviewCard({ review }) {
         ))}
       </div>
       <p className="text-[#010101] text-base leading-relaxed mb-4">
-        "{review.text}"
+        &quot;{review.text}&quot;
       </p>
       <div className="flex items-center gap-2">
         <div className="w-8 h-8 rounded-full bg-[#010101] flex items-center justify-center text-[#FAFAFA] text-xs font-bold">
@@ -66,7 +66,98 @@ function ReviewCard({ review }) {
 
 export default function TestimonialsSection() {
   const [ref, isVisible] = useScrollReveal();
-  const doubled = [...REVIEWS, ...REVIEWS];
+  const scrollRef = useRef(null);
+  const [isDragging, setIsDragging] = useState(false);
+  const [startX, setStartX] = useState(0);
+  const [scrollLeft, setScrollLeft] = useState(0);
+  const animationRef = useRef(null);
+  const positionRef = useRef(0);
+  const speedRef = useRef(0.5);
+
+  // Triple the reviews for seamless infinite loop
+  const tripled = [...REVIEWS, ...REVIEWS, ...REVIEWS];
+
+  const cardWidth = 340 + 24; // card width + margin
+  const totalWidth = REVIEWS.length * cardWidth;
+
+  // Continuous auto-scroll animation (never pauses on hover)
+  const animate = useCallback(() => {
+    if (!isDragging && scrollRef.current) {
+      positionRef.current += speedRef.current;
+
+      // Seamless reset: when we've scrolled past one full set, jump back
+      if (positionRef.current >= totalWidth) {
+        positionRef.current -= totalWidth;
+      }
+
+      scrollRef.current.style.transform = `translateX(-${positionRef.current}px)`;
+    }
+    animationRef.current = requestAnimationFrame(animate);
+  }, [isDragging, totalWidth]);
+
+  useEffect(() => {
+    animationRef.current = requestAnimationFrame(animate);
+    return () => {
+      if (animationRef.current) {
+        cancelAnimationFrame(animationRef.current);
+      }
+    };
+  }, [animate]);
+
+  // Drag handlers
+  const handleMouseDown = (e) => {
+    setIsDragging(true);
+    setStartX(e.clientX);
+    setScrollLeft(positionRef.current);
+  };
+
+  const handleMouseMove = (e) => {
+    if (!isDragging) return;
+    const diff = startX - e.clientX;
+    positionRef.current = scrollLeft + diff;
+
+    // Keep within bounds for seamless loop
+    if (positionRef.current < 0) {
+      positionRef.current += totalWidth;
+    } else if (positionRef.current >= totalWidth) {
+      positionRef.current -= totalWidth;
+    }
+
+    if (scrollRef.current) {
+      scrollRef.current.style.transform = `translateX(-${positionRef.current}px)`;
+    }
+  };
+
+  const handleMouseUp = () => {
+    setIsDragging(false);
+  };
+
+  // Touch handlers
+  const handleTouchStart = (e) => {
+    setIsDragging(true);
+    setStartX(e.touches[0].clientX);
+    setScrollLeft(positionRef.current);
+  };
+
+  const handleTouchMove = (e) => {
+    if (!isDragging) return;
+    const diff = startX - e.touches[0].clientX;
+    positionRef.current = scrollLeft + diff;
+
+    if (positionRef.current < 0) {
+      positionRef.current += totalWidth;
+    } else if (positionRef.current >= totalWidth) {
+      positionRef.current -= totalWidth;
+    }
+
+    if (scrollRef.current) {
+      scrollRef.current.style.transform = `translateX(-${positionRef.current}px)`;
+    }
+  };
+
+  const handleTouchEnd = () => {
+    setIsDragging(false);
+  };
 
   return (
     <section
@@ -98,10 +189,23 @@ export default function TestimonialsSection() {
         </div>
       </div>
 
-      {/* Marquee */}
-      <div className="relative">
-        <div className="flex marquee-track animate-marquee">
-          {doubled.map((review, idx) => (
+      {/* Infinite scroll carousel with drag support */}
+      <div
+        className="relative overflow-hidden cursor-grab active:cursor-grabbing"
+        onMouseDown={handleMouseDown}
+        onMouseMove={handleMouseMove}
+        onMouseUp={handleMouseUp}
+        onMouseLeave={handleMouseUp}
+        onTouchStart={handleTouchStart}
+        onTouchMove={handleTouchMove}
+        onTouchEnd={handleTouchEnd}
+      >
+        <div
+          ref={scrollRef}
+          className="flex will-change-transform"
+          style={{ transform: 'translateX(0px)' }}
+        >
+          {tripled.map((review, idx) => (
             <ReviewCard key={`${review.name}-${idx}`} review={review} />
           ))}
         </div>

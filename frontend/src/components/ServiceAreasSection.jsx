@@ -2,6 +2,7 @@
 
 
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "./ui/tabs";
+import { Clock } from "lucide-react";
 import { useScrollReveal } from "../hooks/useScrollReveal";
 
 const REGIONS = [
@@ -28,6 +29,14 @@ const REGIONS = [
     heading: "Trusted AC Services in Collie & Surrounds",
     body: "From Collie's hot inland summers to the rolling hills of Dardanup and Ferguson, our team provides expert air conditioning services across the region. We understand the unique demands of both rural properties and town residences, delivering solutions that work efficiently in the South West's variable inland climate.",
     image: "/images/team-members.webp",
+  },
+  {
+    id: "donnybrook",
+    label: "Donnybrook",
+    suburbs: "Donnybrook, Balingup, Kirup, Mullalyup, Noggerup, Yabberup",
+    heading: "Air Conditioning Services in Donnybrook",
+    body: "Serving the Donnybrook region with professional air conditioning installation, repairs, and servicing. Whether you're in town or on a rural property, our team delivers reliable solutions tailored to the local climate and your specific needs.",
+    image: "/images/business-owner.jpg",
   },
   {
     id: "manjimup",
@@ -110,6 +119,28 @@ export default function ServiceAreasSection() {
             </TabsContent>
           ))}
         </Tabs>
+
+        {/* Company Hours */}
+        <div className="mt-16 border-t border-[#E5E5E5] pt-10">
+          <div className="flex items-center gap-3 mb-6">
+            <Clock className="w-5 h-5 text-[#010101]" />
+            <h3 className="font-heading font-bold text-xl text-[#010101]">Business Hours</h3>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div className="bg-[#F5F5F5] border border-[#E5E5E5] p-5">
+              <p className="text-sm font-bold text-[#010101] mb-1">Monday – Friday</p>
+              <p className="text-base text-[#010101]/70">7am – 4pm</p>
+            </div>
+            <div className="bg-[#F5F5F5] border border-[#E5E5E5] p-5">
+              <p className="text-sm font-bold text-[#010101] mb-1">Saturday</p>
+              <p className="text-base text-[#010101]/70">Closed</p>
+            </div>
+            <div className="bg-[#F5F5F5] border border-[#E5E5E5] p-5">
+              <p className="text-sm font-bold text-[#010101] mb-1">Sunday</p>
+              <p className="text-base text-[#010101]/70">Closed</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

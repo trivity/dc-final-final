@@ -7,7 +7,7 @@ import { ArrowRight, Heart, MapPin, Wrench, Trophy, Users, ThumbsUp } from "luci
 
 const VALUES = [
   { icon: Heart, title: "Family-Run", text: "Owner-operated by Dylan Giancono. When you call, you talk to the person doing the work." },
-  { icon: MapPin, title: "Locally Based", text: "Based in East Bunbury. We know the South West climate and conditions better than anyone." },
+  { icon: MapPin, title: "Locally Based", text: "Based in Bunbury. We know the South West climate and conditions better than anyone." },
   { icon: Wrench, title: "Hands-On", text: "No subcontractors. No shortcuts. We do the work ourselves, every single time." },
   { icon: Trophy, title: "Community", text: "Proud sponsors of local sport. We're invested in the community we serve." },
   { icon: ThumbsUp, title: "Trusted", text: "Over 50 five-star Google reviews from real customers across the South West." },
@@ -34,7 +34,7 @@ export default function AboutPageContent() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center">
             <div className="md:col-span-5">
               <div className="aspect-[3/4] overflow-hidden">
-                <img src="/images/meet-the-team.webp" alt="DG Air Southwest team" className="w-full h-full object-cover" />
+                <img src="https://assets.cdn.filesafe.space/a5lR91bw2BEdJAXhXwA8/media/69daedbb982fd67a35789f8d.webp" alt="DG Air Southwest team" className="w-full h-full object-cover" />
               </div>
             </div>
             <div className={`md:col-span-7 ${"animate-fade-up"}`}>
@@ -42,9 +42,8 @@ export default function AboutPageContent() {
                 Built on trust, driven by service.
               </h2>
               <div className="flex flex-col gap-4 text-[#010101]/80 text-base md:text-lg leading-relaxed">
-                <p>DG Air Southwest was founded with a simple belief: South West families and businesses deserve air conditioning service that&apos;s reliable, transparent, and genuinely local.</p>
-                <p>Run by Dylan Giancono from East Bunbury, we&apos;re not a franchise or a call centre. When you ring us, you speak to the person who&apos;ll be at your door. We take pride in every job - from a simple service to a full ducted installation - and we treat your home like it&apos;s our own.</p>
-                <p>We&apos;re active sponsors of local sport because we believe in giving back to the community that supports us. With over 50 five-star Google reviews, our reputation speaks for itself.</p>
+                <p>DG South West Air delivers professional air conditioning solutions for homes and commercial spaces throughout Bunbury and the South West. Known for quality workmanship, honest advice, and reliable service, we support our clients with tailored solutions across installation, servicing, and repairs.</p>
+                <p>We work with split systems, evaporative coolers, and ducted air conditioning, helping customers create comfortable, efficient spaces with the right system for their property. With local knowledge and a practical approach, we focus on delivering dependable results and long-term value — not just a quick fix.</p>
               </div>
               <Link href="/contact" className="inline-block mt-8">
                 <Button data-testid="about-cta-quote" className="cta-btn bg-[#010101] text-[#FAFAFA] hover:bg-[#010101]/90 font-medium px-6 rounded-none">

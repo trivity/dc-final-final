@@ -2,13 +2,12 @@
 
 import Link from "next/link";
 import { Button } from "./ui/button";
-import { ArrowRight, Star, Shield, Clock, Users } from "lucide-react";
+import { ArrowRight, Star, Shield, Users } from "lucide-react";
 import { useScrollReveal } from "../hooks/useScrollReveal";
 
 const TRUST_BADGES = [
   { icon: Star, label: "50+ Google Reviews" },
   { icon: Shield, label: "Fully Licensed" },
-  { icon: Clock, label: "24/7 Emergency" },
   { icon: Users, label: "Family Owned" },
 ];
 
@@ -33,7 +32,7 @@ export default function HeroSection() {
               Your Climate,<br />Perfected.
             </h1>
             <p className="text-base md:text-lg text-[#010101]/70 leading-relaxed max-w-xl mb-8 animate-fade-up stagger-2">
-              Local, family-run air conditioning experts. From installation to emergency repairs, we keep homes and businesses comfortable across Bunbury, Margaret River, and the entire South West.
+              Local, family-run air conditioning experts. From installation to repairs, we keep homes and businesses comfortable across Bunbury, Margaret River, and the entire South West.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 mb-12 animate-fade-up stagger-3">
               <Link href="/contact">
@@ -43,11 +42,11 @@ export default function HeroSection() {
               </Link>
               <a href="tel:+61407719208">
                 <Button data-testid="hero-cta-call" variant="outline" className="cta-btn border-[#010101] text-[#010101] hover:bg-[#010101] hover:text-[#FAFAFA] font-medium px-8 py-6 text-base">
-                  Call Now
+                  Call +61407719208
                 </Button>
               </a>
             </div>
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 animate-fade-up stagger-4">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 animate-fade-up stagger-4">
               {TRUST_BADGES.map((badge) => (
                 <div key={badge.label} data-testid={`trust-badge-${badge.label.toLowerCase().replace(/[\s+]/g, '-')}`} className="flex items-center gap-2 text-[#010101]/80">
                   <badge.icon className="w-4 h-4 flex-shrink-0" />
